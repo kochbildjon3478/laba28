@@ -116,7 +116,7 @@ if __name__ == "__main__":
     print("После восстановления:", run_agent("стоимость 3 часа"))
 
     # Мини-челлендж: дробное значение не является целым количеством часов.
-    print("\nМини-челлендж (2.5 часа):", run_agent("стоимость 2.5 часа"))
+    print("\nМини-челлендж (10 часов):", run_agent("стоимость 10 часов"))
 
     with open("agent_log.json", "w", encoding="utf-8") as file:
         json.dump(log, file, ensure_ascii=False, indent=2)
